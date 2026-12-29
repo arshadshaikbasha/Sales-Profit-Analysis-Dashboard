@@ -2,7 +2,7 @@
 
 An interactive Power BI dashboard built on the **Sample Superstore** dataset to analyze sales performance, profitability, and customer behavior across regions, segments, and product categories.
 
-![Power BI](https://github.com/arshadshaikbasha/Sales-Profit-Analysis-Dashboard/blob/main/Dashboard-Page1_Overview.png)
+![Power BI](https://github.com/arshadshaikbasha/Sales-Profit-Analysis-Dashboard/blob/main/Sales%20%26%20Profit-Analysis_Dashboard.pbix)
 ![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
 
 ---
